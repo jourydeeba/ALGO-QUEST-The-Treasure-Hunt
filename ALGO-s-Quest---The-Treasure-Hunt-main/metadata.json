@@ -1,0 +1,6 @@
+{
+  "name": "ALGO QUEST: The Treasure Hunt",
+  "description": "An educational pixel-art browser game comparing BFS, DFS, Dijkstra, A*, and Greedy Best-First search across weighted terrain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
